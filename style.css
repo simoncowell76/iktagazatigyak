@@ -1,0 +1,76 @@
+body{
+    background-color: aliceblue;
+    margin: auto;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-areas:
+    "h h"
+    "as ar"
+    "f f"
+    ;
+
+}
+article h2{
+    border: 2px solid black;
+}
+aside p{
+    padding: 3px;
+}
+aside{
+    border-right: 2px solid black;
+ grid-area: as;
+}
+article{
+    grid-area: ar;
+    padding: 10px;
+
+}
+nav a {
+    text-decoration: none;
+    padding: 5px 10px;
+    border: 1px solid gray;
+    color: black;
+}
+
+nav
+p footer{
+    text-align: center;
+    grid-area: f;
+}
+footer{
+    border-top: 2px solid black;
+}
+header{
+    grid-area: h;
+}
+*{
+    max-width: 1200px;
+    font-size: 12px + 2vw;
+}
+header a :hover{
+    color: rgb(116, 12, 12);
+}
+h1{
+    font-weight: bold;
+}
+aside h2{
+    font-style: italic;
+}
+p{
+    text-align: justify;
+
+}
+@media screen and (max-width:800px) {
+    main{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "h"
+        "ar"
+        "as"
+        "f"
+        ;
+    }
+}
